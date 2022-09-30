@@ -1,3 +1,10 @@
+## Wat heb ik gedaan?
+
+Tijdens de opdracht heb ik als eerste veel bedacht / meegeholpen aan het ontwerp.
+Ik heb samen met Ivar verschillende ideeën geschetst.
+Ook heb ik veel nagedacht en gefocust op een mooie (het liefst geanimeerde) achtergrond.  
+
+
 ## Presentatie
 
 Tijdens de presentatie bleek de achtergrond niet full screen te zijn wanneer het op een groter scherm aangesloten is. Dit betekent dat we de site de volgende keer iets grondiger moeten testen.
